@@ -1,12 +1,12 @@
 [package]
-name = "my-python-project"
+name = "my_python_project"
 version = "1.0.0"
 description = "A Python library for useful utilities"
 language = "Python"
 license = "MIT"
 
 [source]
-repository = "https://github.com/username/my-python-project"
+repository = "https://github.com/SpirisDev/Tests"
 branch = "main"
 
 [build]
@@ -18,6 +18,6 @@ python = ">=3.9"
 packages = ""
 
 [metadata]
-author = "Your Name"
+author = "SpirisDev"
 tags = "python,utilities,library"
-homepage = "https://github.com/username/my-python-project"
+homepage = "https://github.com/SpirisDev/Tests/"

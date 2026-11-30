@@ -1,0 +1,23 @@
+[package]
+name = "my-python-project"
+version = "1.0.0"
+description = "A Python library for useful utilities"
+language = "Python"
+license = "MIT"
+
+[source]
+repository = "https://github.com/username/my-python-project"
+branch = "main"
+
+[build]
+system = "setuptools"
+entry = "pyproject.toml"
+
+[dependencies]
+python = ">=3.9"
+packages = ""
+
+[metadata]
+author = "Your Name"
+tags = "python,utilities,library"
+homepage = "https://github.com/username/my-python-project"
